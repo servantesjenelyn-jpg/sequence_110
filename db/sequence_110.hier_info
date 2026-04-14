@@ -1,0 +1,12 @@
+|sequence_110
+in => nxt.s2.DATAB
+in => nxt.s3.DATAB
+in => Selector0.IN2
+in => pre.s1.DATAIN
+out <= out.DB_MAX_OUTPUT_PORT_TYPE
+state[0] <= state.DB_MAX_OUTPUT_PORT_TYPE
+state[1] <= state.DB_MAX_OUTPUT_PORT_TYPE
+rst => pre~3.DATAIN
+clk => pre~1.DATAIN
+
+
